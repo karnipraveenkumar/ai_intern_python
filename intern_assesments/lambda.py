@@ -42,3 +42,7 @@
 # find largest number
 # largest = lambda a, b: a if a > b else b
 # print(largest(100, 200))
+
+
+students = lambda *names: [student for student in names]
+print(students("ramu", "ravi", "kishore"))
