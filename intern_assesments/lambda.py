@@ -44,5 +44,34 @@
 # print(largest(100, 200))
 
 
-students = lambda *names: [student for student in names]
-print(students("ramu", "ravi", "kishore"))
+# annual_salary = lambda monthly_salary: monthly_salary * 12
+# print(annual_salary(30000))
+
+
+# bonus = lambda salary: salary * 0.10
+# print(bonus(40000))
+
+# eligibility = lambda salary: "Eligible" if salary >= 30000 else "Not Eligible"
+# print(eligibility(35000))
+# print(eligibility(20000))
+
+# deposit = lambda balance, amount: balance + amount
+# print(deposit(10000, 5000))
+
+# withdraw = lambda balance, amount: balance - amount
+# print(withdraw(20000, 5000))
+
+# discount = lambda price: price - (price * 0.20)
+# print(discount(5000))
+
+# result = lambda marks: "Pass" if marks >= 35 else "Fail"
+# print(result(75))
+# print(result(25))
+
+# attendance = lambda hours: "Full Day" if hours >= 8 else "Short Day"
+# print(attendance(9))
+# print(attendance(6))
+
+# validate_email = lambda email: "Valid" if email else "Missing"
+# print(validate_email("praveen@gmail.com"))
+# print(validate_email(""))
