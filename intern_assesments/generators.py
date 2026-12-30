@@ -119,27 +119,4 @@
 #     else:
 #         print("Normal transaction:", amount)
 
-#=================================================================================================================
-
-#Passing a function as an argument
-
-# def addition():
-#     return 10 + 20
-# def display(func):
-#     result = func()
-#     print("Result:", result)
-# display(addition)
-
 #===============================================================================================================
-
-# Returning a function from another function
-
-# def outer():
-#     def inner():
-#         print("This is inner function")
-#     return inner
-# result = outer()
-# result()
-
-#==============================================================================================================
-
