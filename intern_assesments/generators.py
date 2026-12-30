@@ -1,0 +1,68 @@
+# def employees(names):
+#     for name in names:
+#         yield name
+# result=employees(["raju","ravi","kiran","kishore","kranthi","ashok"])
+# print(next(result))
+# print(next(result))
+# print(next(result))
+
+
+# def employee_names():
+#     yield "Praveen"
+#     yield "Rahul"
+#     yield "Ravi"
+# result = employee_names()
+# print(type(result))
+# print(next(result))
+# print(next(result))
+
+
+# def employee_names():
+#     yield "Praveen"
+#     yield "Rahul"
+#     yield "Ravi"
+# result = employee_names()
+# print(result)
+
+
+# employees = [
+#     "Praveen",
+#     "Rahul",
+#     "Kishore",
+#     "Ravi",
+#     "Krishna"
+# ]
+# def employee_generator(employees):
+
+#     for employee in employees:
+#         yield employee
+# result = employee_generator(employees)
+# for emp in result:
+#     print("Processing employee:", emp)
+
+
+# def read_logs(file_path):
+#     with open(file_path, "r") as file:
+#         for line in file:
+#             yield line
+# logs = read_logs("application.log")
+# for log in logs:
+#     print(log)
+
+
+# def employee_ids():
+#     for emp_id in range(1, 1000001):
+#         yield emp_id
+# result = employee_ids()
+# for emp_id in result:
+#     print(emp_id)
+#     if emp_id == 5:
+#         break
+
+    
+# def employee_names():
+#     employees = ["Praveen", "Rahul", "Ravi"]
+#     for employee in employees:
+#         yield employee
+# for emp in employee_names():
+#     print(emp)

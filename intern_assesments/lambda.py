@@ -75,3 +75,10 @@
 # validate_email = lambda email: "Valid" if email else "Missing"
 # print(validate_email("praveen@gmail.com"))
 # print(validate_email(""))
+
+# bonus = lambda *salaries: (
+#     "Eligible" if salary >= 30000 else "Not Eligible"
+#     for salary in salaries
+# )
+# result = bonus(31000, 32000, 33000, 29000, 20000)
+# print(list(result))
