@@ -66,3 +66,80 @@
 #         yield employee
 # for emp in employee_names():
 #     print(emp)
+
+
+#====================================================================================================================
+
+#Your HR application needs to generate employee IDs one by one.
+
+# def employee_generator():
+
+#     employee_id = 101
+
+#     while employee_id <= 105:
+
+#         yield employee_id
+
+#         employee_id += 1
+
+# employees = employee_generator()
+
+# for emp in employees:
+#     print("Employee ID:", emp)
+
+#======================================================================================================
+
+#Imagine you have a file containing 1 million employee records.
+
+# def read_employee_file(filename):
+
+#     with open(filename, "r") as file:
+
+#         for line in file:
+
+#             yield line.strip()
+
+# employees = read_employee_file("employees.txt")
+# for employee in employees:
+
+#     print(employee)
+#===========================================================================================================
+
+#An e-commerce application receives thousands of transactions.
+
+# def transaction_generator():
+#     transactions = [500, 1000, 1500, 2000, 2500]
+#     for amount in transactions:
+#         yield amount
+
+# transactions = transaction_generator()
+# for amount in transactions:
+#     if amount > 1000:
+#         print("High-value transaction:", amount)
+#     else:
+#         print("Normal transaction:", amount)
+
+#=================================================================================================================
+
+#Passing a function as an argument
+
+# def addition():
+#     return 10 + 20
+# def display(func):
+#     result = func()
+#     print("Result:", result)
+# display(addition)
+
+#===============================================================================================================
+
+# Returning a function from another function
+
+# def outer():
+#     def inner():
+#         print("This is inner function")
+#     return inner
+# result = outer()
+# result()
+
+#==============================================================================================================
+

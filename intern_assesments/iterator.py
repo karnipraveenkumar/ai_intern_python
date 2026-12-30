@@ -165,3 +165,122 @@
 
 #==================================================================================================================
 
+                                     #methods
+
+
+# numbers = [10, 20, 30]
+# print(type(map(lambda x: x * 2, numbers)))
+
+# print(type(filter(lambda x: x > 10, numbers)))
+
+# print(type(sorted(numbers)))
+
+# print(type(reversed(numbers)))
+
+# print(type(numbers.sort()))
+
+#================================================================================================================
+
+# prices = [100, 800, 300, 1200, 600, 200]
+# # Filter prices above 500
+# filtered = filter(lambda x: x > 500, prices)
+
+# # Apply 18% GST
+# gst_prices = map(lambda x: x * 1.18, filtered)
+
+# # Sort prices
+# result = sorted(gst_prices)
+
+# print(result)
+
+#==============================================================================================================
+
+# map = Change the data
+
+# prices = [100, 200, 300]
+# it = map(lambda price: price * 1.18, prices)
+# print(next(it))
+# print(next(it))
+# print(next(it))
+
+#=============================================================================================================
+
+# salaries = [25000, 30000, 40000, 50000]
+# new_salaries = map(lambda salary: salary * 1.10,salaries)
+# print(list(new_salaries))
+
+#===============================================================================================================
+
+# filter = Select the data
+
+
+# employees = {
+#     "Rahul": 25000,
+#     "Ravi": 45000,
+#     "Krishna": 60000,
+#     "Praveen": 35000
+# }
+# result = filter(lambda employee: employee[1] > 30000,employees.items())
+# print(list(result))
+
+#=============================================================================================================
+
+# marks = [90, 35, 28, 75, 20, 65]
+# passed = filter(lambda mark: mark >= 35, marks)
+# failed = filter(lambda mark: mark < 35, marks)
+# print("Passed:", list(passed))
+# print("Failed:", list(failed))
+
+#==============================================================================================================
+
+# employees = [
+#     ("Rahul", 25000),
+#     ("Ravi", 45000),
+#     ("Krishna", 35000),
+#     ("Praveen", 50000)
+# ]
+# employees.sort(key=lambda emp: emp[1])
+# print(employees)
+
+#==============================================================================================================
+
+# numbers = [50, 10, 40, 20, 30]
+# result = sorted(numbers)
+# print(result)
+# print(numbers)
+
+#==============================================================================================================
+
+# numbers = [10, 20, 30, 40, 50]
+# result = reversed(numbers)
+# print(next(result))
+# print(next(result))
+# print(next(result))
+
+#====================================================================================================================
+
+#Latest transactions first
+
+# transactions = [
+#     "Payment 1001",
+#     "Payment 1002",
+#     "Payment 1003",
+#     "Payment 1004"
+# ]
+# latest_first = reversed(transactions)
+# for transaction in latest_first:
+#     print(transaction)
+
+#================================================================================================================
+
+#stopping condition
+
+# numbers = iter([10, 20, 30, 0])
+# def get_number():
+#     return next(numbers)
+# it = iter(get_number, 0)
+# for value in it:
+#     print(value)
+
+#=============================================================================================================
+
