@@ -23,7 +23,7 @@
 
 #================================================================================================================
 
-#salary calculator for different departments.
+# salary calculator for different departments.
 
 # def salary_calculator(bonus):
 #     def calculate(salary):
